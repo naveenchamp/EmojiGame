@@ -29,3 +29,4 @@ const WinOrLoseCard = props => {
     </div>
   )
 }
+export default WinOrLoseCard
